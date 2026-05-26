@@ -1,1 +1,2 @@
 # Testing-the-Innovation-Paradox-Contest-Theory-via-Panel-Econometrics-Project-Overview
+This project investigates the empirical relationship between income inequality and economic growth across a panel dataset of 32 countries (2000–2024). Moving beyond standard baseline regressions, this study uncovers the "Human Capital Paradox"—where high tertiary education enrollment fails to stimulate growth due to institutional rent-seeking incentives, explicitly modeled through the Tullock Contest Success Function (CSF).
